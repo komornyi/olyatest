@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Odesa Prestige Wine — Reynolds & Reyner",
+    "source": "https://www.behance.net/gallery/238490045/Odesa-Prestige-Wine",
+    "type": "style+content",
+    "take": [
+      "official project photography",
+      "black/ivory/gold palette",
+      "intricate Odesa illustration language",
+      "premium editorial pacing"
+    ],
+    "avoid": [
+      "invented unrelated project content",
+      "generic gradients and cards"
+    ],
+    "rationale": "Official public studio case used because the live model route returns Model not find.",
+    "dimensions": {
+      "typography": "Original RR family extracted from the studio's public stylesheet",
+      "composition": "Full-bleed cinematic imagery with oversized editorial typography",
+      "palette": "charcoal, warm ivory, muted gold",
+      "imagery": "official case photography",
+      "shape_language": "sharp, architectural, engraved",
+      "density": "spacious with dense illustration details",
+      "motion": "slow reveal, parallax, clip wipe",
+      "emotion": "premium, coastal, mysterious"
+    }
+  }
+]

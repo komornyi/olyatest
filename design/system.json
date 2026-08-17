@@ -1,0 +1,54 @@
+{
+  "logo_rules": "Text ODESA PRESTIGE plus the star mark; no unrelated KND logo.",
+  "typography": {
+    "primary": "RR",
+    "secondary": "RR",
+    "provenance": "Embedded public @font-face from reynoldsandreyner.com stylesheet",
+    "license_status": "client_provided"
+  },
+  "colors": {
+    "tokens": {
+      "ink": "#0d0d0d",
+      "paper": "#e9e7e2",
+      "gold": "#c9a56a",
+      "white": "#f5f2eb"
+    },
+    "provenance": "Derived from official case imagery and studio site."
+  },
+  "grid": "12-column editorial grid",
+  "spacing": "Large vertical rhythm: 10–17vh between narrative sections",
+  "shapes": "Sharp lines, no rounded cards",
+  "imagery": "Official Odesa Prestige case photography",
+  "iconography": "Custom geometric star mark",
+  "motion": {
+    "principles": [
+      "slow cinematic reveals",
+      "subtle hero parallax",
+      "clip-mask image entrances"
+    ],
+    "reduced_motion": "All movement disabled or simplified via useReducedMotion and media query."
+  },
+  "components": [
+    "Header",
+    "Hero",
+    "Intro",
+    "ImagePanel",
+    "Collection",
+    "Closing"
+  ],
+  "do_dont": {
+    "do": [
+      "use official assets",
+      "preserve product labels",
+      "maintain premium restraint"
+    ],
+    "dont": [
+      "add generic UI cards",
+      "use unrelated projects",
+      "over-animate"
+    ]
+  },
+  "unresolved": [
+    "Exact original Odesa page DOM and section ordering are unavailable because the live route is broken."
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Faithful editorial reconstruction",
+    "strategic_idea": "Rebuild the unavailable one-page case from the studio's own public assets and font.",
+    "project_fit": "Selected for exact visual continuity.",
+    "typography": "RR 200/400/700",
+    "palette": [
+      "#0d0d0d",
+      "#e9e7e2",
+      "#c9a56a"
+    ],
+    "composition": "Full viewport hero, editorial story, vertical product collection.",
+    "imagery": "Official Behance case assets.",
+    "shape_language": "Minimal UI, engraved product art.",
+    "motion": "Motion/react parallax, clip reveal and stagger.",
+    "risks": [
+      "Original route unavailable, so section order is reconstructed rather than DOM-copied."
+    ],
+    "distinct_from": [
+      "No generic startup cards, no unrelated KND content."
+    ]
+  }
+]

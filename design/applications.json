@@ -1,0 +1,18 @@
+[
+  {
+    "type": "landing",
+    "audience": "Оля, внутренняя демонстрация Ka&Di Hub",
+    "message": "Faithful Odesa Prestige one-page visual experience.",
+    "format": "Responsive React/Vite single page",
+    "validation_result": "pending build and browser QA",
+    "notes": "Uses official case photography and RR font."
+  },
+  {
+    "type": "mobile",
+    "audience": "Оля",
+    "message": "Same narrative stacked vertically.",
+    "format": "Responsive layout under 760px",
+    "validation_result": "pending",
+    "notes": "Maintains large typography and image-led pacing."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "project": "Olya Test — Odesa Prestige",
+  "goal": "Одностраничная дизайн-копия кейса Odesa Prestige с максимально близкой типографикой, композицией и анимацией Reynolds & Reyner",
+  "audience": "Оля, внутренняя демонстрация Ka&Di Hub",
+  "positioning": "TODO",
+  "desired_perception": [
+    "TODO",
+    "TODO"
+  ],
+  "category_codes": [
+    "TODO"
+  ],
+  "differentiator": "TODO",
+  "constraints": [
+    "TODO"
+  ],
+  "required_applications": [
+    "landing",
+    "mobile",
+    "social"
+  ],
+  "anti_references": [
+    "TODO"
+  ]
+}

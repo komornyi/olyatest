@@ -1,0 +1,14 @@
+{
+  "status": "approved",
+  "selected_direction": "Faithful editorial reconstruction",
+  "approved_by": "Olya via Telegram instruction",
+  "approved_at": "2026-08-18T00:00:00Z",
+  "locked_decisions": [
+    "one-page experience",
+    "project slug olyatest",
+    "official case imagery",
+    "RR font",
+    "restrained motion"
+  ],
+  "change_rule": "Any locked design change requires explicit reviewer approval."
+}
